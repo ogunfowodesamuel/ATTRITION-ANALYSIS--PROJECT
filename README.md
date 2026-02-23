@@ -3,6 +3,7 @@
 ## Project Overview
 This project is an exploratory data analysis to find out 
 what is most responsible for attrition in the firm.
+[Data set gotten from Kaggle]
 
 ## Tools Used
 - Power BI
@@ -13,7 +14,8 @@ what is most responsible for attrition in the firm.
 - Data Visualization.
 
 ## Preview
-
+https://github.com/ogunfowodesamuel/ATTRITION-ANALYSIS--PROJECT/blob/main/Attrition%20dashboard.png
 > Click the link above to see a preview of final dashboard.
-> 
+
+
   
