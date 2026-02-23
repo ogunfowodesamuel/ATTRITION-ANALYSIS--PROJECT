@@ -3,7 +3,7 @@
 ## Project Overview
 This project is an exploratory data analysis to find out 
 what is most responsible for attrition in the firm.
-[Data set gotten from Kaggle]
+[Data set was gotten from Kaggle]
 
 ## Tools Used
 - Power BI
